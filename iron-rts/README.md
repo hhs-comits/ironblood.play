@@ -1,4 +1,4 @@
-# Iron RTS: battle sandbox (v0.02, test build)
+# Iron RTS: battle sandbox (v0.03, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -13,4 +13,4 @@ side. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the 
 
 The first visit may reload the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.02.zip` (unzip and keep `iron-rts.exe` next to the `.dll`).
+Windows version: `iron-rts-windows-v0.03.zip` (unzip and keep `iron-rts.exe` next to the `.dll`).
