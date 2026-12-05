@@ -1,23 +1,30 @@
-# Iron RTS: battle sandbox and network test (v0.04, test build)
+# Iron RTS: first economy match (v0.05, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
 
-A test of Iron RTS: four armies of spearmen, hunters and outriders. Chrome, Edge or Firefox on a PC
-with a graphics card. Press **F1** in the game for the keys.
+A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
+the keys.
 
-**Network match (new in v0.04):** PC and browser players can play each other.
-- One player picks "Host with a join code" and reads out the code (it looks like WOLF-4821).
-- The others type it next to "Join". Up to four players, each picks a side in the lobby.
-- On the same local network, PCs can also use "Host on this network" and join with the host's address.
-- Orders run 0.2 s after the click on every computer. The game checks that every computer still has the
-  same battle and shows "OUT OF SYNC" if not.
+**New in v0.05: the economy.** "New match (alone)" (2, 3 or 4 sides) or a network match with
+"Match (economy)" in the lobby. Each side starts with a Great Hall and citizens.
+- Citizens gather wood, food (berry bushes and fields), stone and gold: select them and right-click a
+  tree, bush, mine or field. Idle citizens also find work on their own.
+- The command card (bottom left) builds: Hut (houses 50), Woodcutters' Camp, Mining Camp, Granary,
+  Barley Field, War Lodge, Hunters' Lodge, Horse Pen, Great Hall. Its keys are R T Y U I F G H J K C V B N M.
+  Left-click places the building (Shift keeps placing), right-click or Esc stops.
+- Select a building to train units: citizens at the Great Hall, spearmen, hunters and outriders at the
+  lodges and the horse pen (Shift: 5 at once). Right-click sets the rally point.
+- "." picks the next idle citizen, Home looks at your Great Hall.
+- No computer players yet: the other sides wait. F6 plays the next side.
 
-**Alone:** "Battle sandbox". Left-drag selects your units, right-click moves or attacks, R then a click
-attack-moves, T stops. F5 sends every army to the middle, F6 plays the next side. F2 saves, F3 loads,
-F4 replays the battle from the start, F10 goes back to the menu. F8 / F9 run the benchmark with 4000 /
-10,000 units (also `?bench=4000` or `?bench=10000` in the address bar).
+**Network match:** one player picks "Host with a join code" and reads out the code (like WOLF-4821);
+the others type it next to "Join". Up to four players, PC and browser together. The host picks
+"Match (economy)" or "Battle (four armies)".
 
-The first visit may reload the page once (it needs that to run with threads).
+**Battle sandbox** (alone): four armies; F5 sends them to the middle, F8 / F9 run the benchmark.
 
-Windows version: `iron-rts-windows-v0.04.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
+the page once (it needs that to run with threads).
+
+Windows version: `iron-rts-windows-v0.05.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
