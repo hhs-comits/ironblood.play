@@ -1,4 +1,4 @@
-# Iron RTS: techs and hunting (v0.09, test build)
+# Iron RTS: Muster War (v0.10, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,15 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.09: techs and hunting.**
+**New in v0.10: Muster War.** Menu "New Muster War vs computer" (1v1 or 2v2), or the lobby mode
+"Muster War" online (sides 1 and 3 against 2 and 4). No economy: pick a unit card and paint banners on
+your Muster Ground (left drag; right-click drops the card). Every 30 seconds the war horn turns all
+banners into a wave that marches down the lane. Gold comes in by itself, from kills, from enemy
+Watchtowers and from holding the Waystone in the middle. Buy the next tier, tribute and smithy levels
+(Star-Iron, Horn Bows, Ring Mail) on the "Upgrades" page. After 20 minutes the Blood Tide makes every
+hit harder. Destroy the enemy High Tower to win.
+
+**v0.09: techs and hunting.**
 - Sheep and deer graze near every start: right-click one with citizens to hunt it (warriors attack).
   Every dead animal leaves a carcass that citizens gather fast. Wolf packs attack anyone near their den:
   send warriors.
