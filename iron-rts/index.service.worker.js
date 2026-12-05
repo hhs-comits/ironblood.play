@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796489825|3507571';
+const CACHE_VERSION = '1796500699|4656683';
 /** @type {string} */
 const CACHE_PREFIX = 'Iron RTS-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;

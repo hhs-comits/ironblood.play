@@ -1,4 +1,4 @@
-# Iron RTS: defences and siege (v0.08, test build)
+# Iron RTS: techs and hunting (v0.09, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,16 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.08: defences and siege.** The citizens' command card has two more pages: "War buildings ›"
+**New in v0.09: techs and hunting.**
+- Sheep and deer graze near every start: right-click one with citizens to hunt it (warriors attack).
+  Every dead animal leaves a carcass that citizens gather fast. Wolf packs attack anyone near their den:
+  send warriors.
+- Eight techs, researched from a building's card: Sledges (Great Hall), Iron Plough (Granary), Felling
+  Axes (Woodcutters' Camp), Deep Picks (Mining Camp), Star-Iron, Horn Bows, Ring Mail (the new Forge),
+  Field Carpentry (Siege Yard). Point at a button to read what it does.
+- Computer players research techs, hunt, and clear wolves near their base.
+
+**v0.08: defences and siege.** The citizens' command card has two more pages: "War buildings ›"
 (lodges, Horse Pen, Siege Yard) and "Defences ›" (Lookout, Watchtower, Timber Palisade, Stone Wall,
 Timber Gate, Gatehouse); Esc goes back.
 - The Great Hall, Lookouts and Watchtowers shoot at enemies in reach (select one to see its range ring).
@@ -47,4 +56,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.08.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.09.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
