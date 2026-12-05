@@ -1,4 +1,4 @@
-# Iron RTS: match against the computer (v0.07, test build)
+# Iron RTS: defences and siege (v0.08, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,9 +6,20 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.07: computer players.** "New match vs computer" (2, 3 or 4 sides): you play side 1 and
+**New in v0.08: defences and siege.** The citizens' command card has two more pages: "War buildings ›"
+(lodges, Horse Pen, Siege Yard) and "Defences ›" (Lookout, Watchtower, Timber Palisade, Stone Wall,
+Timber Gate, Gatehouse); Esc goes back.
+- The Great Hall, Lookouts and Watchtowers shoot at enemies in reach (select one to see its range ring).
+- Walls: press and drag a line. Gates open only for your own people; R turns a gate while placing it.
+- Stone buildings (Watchtower, Stone Wall, Gatehouse) take damage only from siege once finished.
+- Siege Yard: Battering Ram (buildings only, very hard hits) and Catapult (rocks hurt everything where
+  they land, nothing closer than 5 m).
+- Computer players build towers, walls and gates and bring rams and catapults; two new styles, Siege
+  and Fortress.
+
+**v0.07: computer players.** "New match vs computer" (2, 3 or 4 sides): you play side 1 and
 every other side is a computer player. Pick Easy, Normal or Hard (they differ only in how fast the
-computer gathers and trains) and a style (Balanced, Raider, Boomer, Turtle, or any). No computer
+computer gathers and trains) and a style (Balanced, Raider, Boomer, Turtle, Siege, Fortress, or any). No computer
 war-host marches before minute 15 / 11 / 7, and it knows only what its people have seen. In a network
 lobby the host can put a computer player on any free side ("Computer" row).
 
@@ -21,7 +32,7 @@ and a victory / defeat screen. F12 shows the whole map in a match alone.
 - Citizens gather wood, food (berry bushes and fields), stone and gold: select them and right-click a
   tree, bush, mine or field. Idle citizens also find work on their own.
 - The command card (bottom left) builds: Hut (houses 50), Woodcutters' Camp, Mining Camp, Granary,
-  Barley Field, War Lodge, Hunters' Lodge, Horse Pen, Great Hall. Its keys are R T Y U I F G H J K C V B N M.
+  Barley Field, Great Hall, plus the war buildings and defences pages. Its keys are R T Y U I F G H J K C V B N M.
   Left-click places the building (Shift keeps placing), right-click or Esc stops.
 - Select a building to train units: citizens at the Great Hall, spearmen, hunters and outriders at the
   lodges and the horse pen (Shift: 5 at once). Right-click sets the rally point.
@@ -36,4 +47,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.07.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.08.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
