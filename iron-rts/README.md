@@ -1,4 +1,4 @@
-# Iron RTS: first economy match (v0.05, test build)
+# Iron RTS: economy match with fog of war (v0.06, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,11 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.05: the economy.** "New match (alone)" (2, 3 or 4 sides) or a network match with
+**New in v0.06:** fog of war (you see only round your people and buildings; explored land stays
+darker; enemy buildings stay shown once seen), a minimap (bottom right: click or drag to look there),
+and a victory / defeat screen. F12 shows the whole map in a match alone.
+
+**The economy (v0.05):** "New match (alone)" (2, 3 or 4 sides) or a network match with
 "Match (economy)" in the lobby. Each side starts with a Great Hall and citizens.
 - Citizens gather wood, food (berry bushes and fields), stone and gold: select them and right-click a
   tree, bush, mine or field. Idle citizens also find work on their own.
@@ -27,4 +31,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.05.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.06.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
