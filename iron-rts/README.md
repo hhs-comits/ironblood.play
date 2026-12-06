@@ -1,4 +1,4 @@
-# Iron RTS: statistics, replays and info (v0.15, test build)
+# Iron RTS: sound (v0.16, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,13 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.15: statistics, replays and info.**
+**New in v0.16: sound.**
+- Battle sounds (blows, arrows, catapults and trebuchets, deaths), work sounds, unit voices when you
+  select or order, alerts (trained, built, researched, destroyed, war host), birds and wind that
+  quiet down while a battle is heard. Only what your side can see is heard.
+- Settings → Game: Sound effects and voices, Ambience. The browser plays sound after your first click.
+
+**v0.15: statistics, replays and info.**
 - End screen with statistics: summary table and chart, economy, army, buildings, a time line. Esc →
   Statistics shows them during a match.
 - Replays: the last 20 matches are kept (Replays on the title screen and in the Esc menu); the viewer
