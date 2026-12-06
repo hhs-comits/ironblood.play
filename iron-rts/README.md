@@ -1,4 +1,4 @@
-# Iron RTS: allies and castles (v0.12, test build)
+# Iron RTS: engines, fire and traps (v0.13, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,20 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.12: allies, Field Medics, Stronghold, upgrades, Fire At.**
+**New in v0.13: engines, fire and traps.**
+- Giant's Sling (Stronghold): a big stone thrower that must set up (4 s) before it throws and pack up
+  (3 s) before it moves (Set up / Pack up on its card); its stones hurt everyone where they land.
+- Mantlet (Siege Yard): a moving shield; arrows at friends just behind it hit the mantlet.
+- Catapult Tower (needs a Siege Yard) and Trebuchet Tower (needs a Stronghold, at most 4) in Defences.
+- Fire: build a Brazier, then research Fire Arrows (Forge): towers and the Great Hall near it shoot
+  burning arrows. Fire Pots (Siege Yard) set catapult rocks alight. Burning buildings lose health until
+  the fire dies; stone does not burn.
+- Traps: Spike Pit and Pitch Ditch are hidden from the enemy; Stakes slow enemy riders; Light sets a
+  Pitch Ditch near your Brazier on fire.
+- Boiling oil on stone walls and gatehouses; Giant Masonry (Stronghold), then Thick Wall per section.
+- The computer players use all of this too.
+
+**v0.12: allies, Field Medics, Stronghold, upgrades, Fire At.**
 - Teams: the menu's "Teams" setting plays 2 against 2 with a computer ally; online, the lobby has a
   team row. Allies start side by side, share sight, never hurt each other, can build each other's
   sites and win together. The Great Hall card sends 100 of a resource to an ally (Shift: 500).
@@ -90,4 +103,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.12.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.13.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
