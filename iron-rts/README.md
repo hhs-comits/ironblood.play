@@ -1,4 +1,4 @@
-# Iron RTS: missions & slim web build (v0.25, test build)
+# Iron RTS: missions & slim web build (v0.26, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,10 +6,10 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.24 & v0.25: missions, slim web build, terrain minimap.**
+**New in v0.24 & v0.26: missions, slim web build, terrain minimap.**
 - **The Iron Hold** (v0.24): assault a finished castle in the centre of a Huge map (two stone wall rings, gatehouses, towers, moat with causeways, garrison, sorties, war bands and outposts). Scales across Easy, Normal and Hard; destroy the Stronghold keep to win.
-- **The Northern Citadel** (v0.25): a massive fortified citadel against the north edge with a moat, automated drawbridge, Catapult & Trebuchet Towers, braziers, boiling oil, thick walls, palisade screen and traps (Hard adds a second outer ring).
-- **Hold the Fort** (v0.25): defend the central castle ground (Ready castle or Build first with 8 / 12 / 15 min of peace) against 20 escalating waves of raiders with siege engines, progressive arms and veteran ranks.
+- **The Northern Citadel** (v0.26): a massive fortified citadel against the north edge with a moat, automated drawbridge, Catapult & Trebuchet Towers, braziers, boiling oil, thick walls, palisade screen and traps (Hard adds a second outer ring).
+- **Hold the Fort** (v0.26): defend the central castle ground (Ready castle or Build first with 8 / 12 / 15 min of peace) against 20 escalating waves of raiders with siege engines, progressive arms and veteran ranks.
 - **Smaller, sharper web build**: `index.pck` reduced from 73.3 MB to 26.5 MB (-64%) using Lossy WebP textures with 3D mipmaps and streamlined web LODs.
 - **Upgraded minimap**: shows biome ground colours, elevation shading, rocky ridges and dark forests.
 
@@ -38,7 +38,7 @@ the keys.
 **v0.20: a new look.**
 - Every screen shares one look: framed buttons that light up and click, clear check boxes, bronze
   panels. The main menu shows a real match behind it and a big "Play vs computer" button.
-- The match screen is quieter: frame times and unit counts are off (Settings → Game → Performance
+- The match screen is quieter: frame times and unit counts are off (Settings â†’ Game â†’ Performance
   numbers brings them back); the top bar shows each good in its own colour.
 
 **v0.19: weather.**
@@ -48,10 +48,10 @@ the keys.
 - New match / lobby: "Weather" option (on by default). The top bar names the weather.
 
 **v0.18: bridges, earthworks and cheats.**
-- On real maps the build cards have a "Land ›" page: Timber Bridge (drag a line across a river or
+- On real maps the build cards have a "Land â€º" page: Timber Bridge (drag a line across a river or
   lake, built from the bank out), Drawbridge (only your side can cross, Raise/Lower like a gate),
   and earthworks: Raise, Lower, Flatten, Fill and Moat. Citizens dig them.
-- Esc → Cheats...: Infinite resources and War chest (+500 of everything; Reveal map was retired when fog of war was removed in v0.22). Other players
+- Esc â†’ Cheats...: Infinite resources and War chest (+500 of everything; Reveal map was retired when fog of war was removed in v0.22). Other players
   are told when a cheat is used.
 
 **v0.17: real maps.**
@@ -67,15 +67,15 @@ the keys.
 - Battle sounds (blows, arrows, catapults and trebuchets, deaths), work sounds, unit voices when you
   select or order, alerts (trained, built, researched, destroyed, war host), birds and wind that
   quiet down while a battle is heard. (Fog-gated hearing was retired in v0.22 when fog of war was removed.)
-- Settings → Game: Sound effects and voices, Ambience. The browser plays sound after your first click.
+- Settings â†’ Game: Sound effects and voices, Ambience. The browser plays sound after your first click.
 
 **v0.15: statistics, replays and info.**
-- End screen with statistics: summary table and chart, economy, army, buildings, a time line. Esc →
+- End screen with statistics: summary table and chart, economy, army, buildings, a time line. Esc â†’
   Statistics shows them during a match.
 - Replays: the last 20 matches are kept (Replays on the title screen and in the Esc menu); the viewer
   pauses, plays 1x to 8x, restarts, and shows the whole map or one side's view.
 - Info window: rest the mouse on a unit, building or resource.
-- First-click hints for every unit and building (Settings → Game turns them off or shows them again).
+- First-click hints for every unit and building (Settings â†’ Game turns them off or shows them again).
 - Top bar: people and housing, citizens, army, game time, Idle and Help buttons.
 
 **v0.14: game menu, saves and settings.**
@@ -144,8 +144,8 @@ hit harder. Destroy the enemy High Tower to win.
   Field Carpentry (Siege Yard). Point at a button to read what it does.
 - Computer players research techs, hunt, and clear wolves near their base.
 
-**v0.08: defences and siege.** The citizens' command card has two more pages: "War buildings ›"
-(lodges, Horse Pen, Siege Yard) and "Defences ›" (Lookout, Watchtower, Timber Palisade, Stone Wall,
+**v0.08: defences and siege.** The citizens' command card has two more pages: "War buildings â€º"
+(lodges, Horse Pen, Siege Yard) and "Defences â€º" (Lookout, Watchtower, Timber Palisade, Stone Wall,
 Timber Gate, Gatehouse); Esc goes back.
 - The Great Hall, Lookouts and Watchtowers shoot at enemies in reach (select one to see its range ring).
 - Walls: press and drag a line. Gates open only for your own people; R turns a gate while placing it.
@@ -185,4 +185,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.25.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.26.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
