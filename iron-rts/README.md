@@ -1,4 +1,4 @@
-# Iron RTS: game menu, saves and settings (v0.14, test build)
+# Iron RTS: statistics, replays and info (v0.15, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,16 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.14: game menu, saves and settings.**
+**New in v0.15: statistics, replays and info.**
+- End screen with statistics: summary table and chart, economy, army, buildings, a time line. Esc →
+  Statistics shows them during a match.
+- Replays: the last 20 matches are kept (Replays on the title screen and in the Esc menu); the viewer
+  pauses, plays 1x to 8x, restarts, and shows the whole map or one side's view.
+- Info window: rest the mouse on a unit, building or resource.
+- First-click hints for every unit and building (Settings → Game turns them off or shows them again).
+- Top bar: people and housing, citizens, army, game time, Idle and Help buttons.
+
+**v0.14: game menu, saves and settings.**
 - Esc (with nothing to cancel) opens the game menu: save, load, settings, leave. It pauses a game alone.
 - Named saves for matches, Muster War and the sandbox; the title screen has Load game too. Saves stay
   in the browser between visits.
