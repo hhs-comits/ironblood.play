@@ -1,4 +1,4 @@
-# Iron RTS: playing together online (v0.21, test build)
+# Iron RTS: IB1 looks, no fog (v0.22, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,15 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.21: playing together online.**
+**New in v0.22: Halit's fix list.**
+- No fog of war or shroud: the whole map is always visible (enemy hidden traps stay hidden).
+- Units use the original game's textured models and its work, fight, idle and death animations.
+- Dead animals lie where they fell; Catapult Towers carry a catapult, Trebuchet Towers and the
+  Stronghold a trebuchet that turns and swings.
+- Stones fly smoothly with smoke trails and dust; burning buildings have real flames and smoke.
+- "Infinite queue" on training buildings.
+
+**v0.21: playing together online.**
 - Pause for everyone (Pause key or Esc menu; the one who paused or the host ends it, at most 5
   minutes) and game speed for everyone (speed keys). A computer that cannot keep up slows the match a
   little instead of stuttering.

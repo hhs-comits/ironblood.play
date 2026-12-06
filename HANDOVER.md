@@ -1,6 +1,6 @@
 # ironblood.play: handover
 
-Last updated 2026-12-06 (Iron RTS v0.21 web build).
+Last updated 2026-12-06 (Iron RTS v0.22 web build).
 
 ## What this repository is
 Public GitHub Pages site with **built web files only** (no source). Source lives in the private
@@ -25,5 +25,5 @@ repositories `hhs-comits/RTS-Ironblood` (IRONBLOOD 1) and `hhs-comits/Iron-RTS` 
    `BASE_URL=https://hhs-comits.github.io/ironblood.play/iron-rts VARIANTS=.,nothreads node tests/web/web_test.js`.
 
 ## State
-- Iron RTS: v0.21 (online match control), ironblood.play PR 131.
+- Iron RTS: v0.22 (Halit's fix list: no fog, IB1 unit art, engines on towers), from Iron-RTS merge 85977a8.
 - IRONBLOOD 1: see `HANDOVER.md` in `hhs-comits/RTS-Ironblood`.
