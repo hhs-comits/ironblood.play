@@ -1,4 +1,4 @@
-# Iron RTS: army orders (v0.11, test build)
+# Iron RTS: allies and castles (v0.12, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,20 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.11: army orders.**
+**New in v0.12: allies, Field Medics, Stronghold, upgrades, Fire At.**
+- Teams: the menu's "Teams" setting plays 2 against 2 with a computer ally; online, the lobby has a
+  team row. Allies start side by side, share sight, never hurt each other, can build each other's
+  sites and win together. The Great Hall card sends 100 of a resource to an ally (Shift: 500).
+- Field Medic (War Lodge): heals hurt friends and allies nearby; right-click a hurt friend to heal it.
+  Field Surgery (War Lodge) makes medics heal faster and farther.
+- Stronghold: a new building that trains the Elite Axeman (Berserker).
+- Building upgrades: Upgrade on a building's card, three levels: more health, armor, sight, faster
+  training, more housing; towers and the keep get more arrows and reach. The keep throws boulders.
+- Fire At: select a tower or the keep and right-click an enemy (or use the Fire At button) to pick its
+  target. Hold Fire stops it shooting until you press Free fire.
+- The computer players use all of this too. The forge has its real model now (it was a box).
+
+**v0.11: army orders.**
 - Warriors' command card: Attack-move, Stop, Patrol (click the ground: they walk back and forth),
   Formation (Line, Block, Wedge, Loose, Ring for group moves), Dismiss, and four stances: Aggressive,
   Defensive (stays within 12 m of its post), Stand ground (never moves by itself), Hold fire.
@@ -77,4 +90,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.11.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.12.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
