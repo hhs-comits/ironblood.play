@@ -1,4 +1,4 @@
-# Iron RTS: sound (v0.16, test build)
+# Iron RTS: real maps (v0.17, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,16 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.16: sound.**
+**New in v0.17: real maps.**
+- Ten lands from the map maker: hills, rivers with fords (shallow water units can wade), lakes,
+  rocky ridges and thick forest. Four map sizes (small to huge).
+- New match: pick the land, the map size and your start place on the little map; in a match with
+  friends the host picks the land and size and everyone clicks a start place.
+- The ground has height: buildings need fairly level ground and flatten their spot, steep slopes and
+  rock cannot be crossed, thick forest must be felled from its edge before you can walk or build there.
+- Press F1, second page, "The land" for the details.
+
+**v0.16: sound.**
 - Battle sounds (blows, arrows, catapults and trebuchets, deaths), work sounds, unit voices when you
   select or order, alerts (trained, built, researched, destroyed, war host), birds and wind that
   quiet down while a battle is heard. Only what your side can see is heard.
