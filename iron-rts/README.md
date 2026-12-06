@@ -1,4 +1,4 @@
-# Iron RTS: bridges, earthworks and cheats (v0.18, test build)
+# Iron RTS: weather (v0.19, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,13 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.18: bridges, earthworks and cheats.**
+**New in v0.19: weather.**
+- Clear skies, overcast, rain, thunderstorms (lightning strikes!), blizzards, mist and snow come and
+  go every few minutes. They slow units, shorten sight and aim a little, and change harvests (rain
+  helps farms, snow hurts them). Rain, snow, wet ground, thunder and rain sounds.
+- New match / lobby: "Weather" option (on by default). The top bar names the weather.
+
+**v0.18: bridges, earthworks and cheats.**
 - On real maps the build cards have a "Land ›" page: Timber Bridge (drag a line across a river or
   lake, built from the bank out), Drawbridge (only your side can cross, Raise/Lower like a gate),
   and earthworks: Raise, Lower, Flatten, Fill and Moat. Citizens dig them.
