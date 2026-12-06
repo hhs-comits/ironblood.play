@@ -1,4 +1,4 @@
-# Iron RTS: real maps (v0.17, test build)
+# Iron RTS: bridges, earthworks and cheats (v0.18, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,14 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.17: real maps.**
+**New in v0.18: bridges, earthworks and cheats.**
+- On real maps the build cards have a "Land ›" page: Timber Bridge (drag a line across a river or
+  lake, built from the bank out), Drawbridge (only your side can cross, Raise/Lower like a gate),
+  and earthworks: Raise, Lower, Flatten, Fill and Moat. Citizens dig them.
+- Esc → Cheats...: Infinite resources, Reveal map and War chest (+500 of everything). Other players
+  are told when a cheat is used.
+
+**v0.17: real maps.**
 - Ten lands from the map maker: hills, rivers with fords (shallow water units can wade), lakes,
   rocky ridges and thick forest. Four map sizes (small to huge).
 - New match: pick the land, the map size and your start place on the little map; in a match with
