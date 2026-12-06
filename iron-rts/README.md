@@ -1,4 +1,4 @@
-# Iron RTS: weather (v0.19, test build)
+# Iron RTS: a new look for the menus (v0.20, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,13 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.19: weather.**
+**New in v0.20: a new look.**
+- Every screen shares one look: framed buttons that light up and click, clear check boxes, bronze
+  panels. The main menu shows a real match behind it and a big "Play vs computer" button.
+- The match screen is quieter: frame times and unit counts are off (Settings → Game → Performance
+  numbers brings them back); the top bar shows each good in its own colour.
+
+**v0.19: weather.**
 - Clear skies, overcast, rain, thunderstorms (lightning strikes!), blizzards, mist and snow come and
   go every few minutes. They slow units, shorten sight and aim a little, and change harvests (rain
   helps farms, snow hurts them). Rain, snow, wet ground, thunder and rain sounds.
