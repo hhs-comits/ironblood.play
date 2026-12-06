@@ -1,4 +1,4 @@
-# Iron RTS: engines, fire and traps (v0.13, test build)
+# Iron RTS: game menu, saves and settings (v0.14, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,17 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.13: engines, fire and traps.**
+**New in v0.14: game menu, saves and settings.**
+- Esc (with nothing to cancel) opens the game menu: save, load, settings, leave. It pauses a game alone.
+- Named saves for matches, Muster War and the sandbox; the title screen has Load game too. Saves stay
+  in the browser between visits.
+- Settings: health bars, shadows, full screen, and a Controls page to change any key.
+- Control groups: Ctrl+1-9 to set, 1-9 to pick (twice to look at it), Shift+1-9 to add.
+- Double-click a unit for all of its kind on screen, Ctrl+click for the whole map, Alt+drag for
+  citizens only, comma for all of the selected kinds.
+- Health bars in each side's colour with rank pips (Insert: hurt and selected / all / none).
+
+**v0.13: engines, fire and traps.**
 - Giant's Sling (Stronghold): a big stone thrower that must set up (4 s) before it throws and pack up
   (3 s) before it moves (Set up / Pack up on its card); its stones hurt everyone where they land.
 - Mantlet (Siege Yard): a moving shield; arrows at friends just behind it hit the mantlet.
@@ -103,4 +113,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.13.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.14.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
