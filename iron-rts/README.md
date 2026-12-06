@@ -1,4 +1,4 @@
-# Iron RTS: Muster War (v0.10, test build)
+# Iron RTS: army orders (v0.11, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,20 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.10: Muster War.** Menu "New Muster War vs computer" (1v1 or 2v2), or the lobby mode
+**New in v0.11: army orders.**
+- Warriors' command card: Attack-move, Stop, Patrol (click the ground: they walk back and forth),
+  Formation (Line, Block, Wedge, Loose, Ring for group moves), Dismiss, and four stances: Aggressive,
+  Defensive (stays within 12 m of its post), Stand ground (never moves by itself), Hold fire.
+- Shift + right-click queues a waypoint after the current order. A warrior that chased an enemy by
+  itself walks back to its post afterwards.
+- Ranks: warriors that hurt and kill enemies become Veteran, Elite and Champion (1/8 more attack and
+  health each).
+- New units: Reaver (War Lodge) and Iron Rider (Horse Pen); the computer players train them too.
+- Demolish: select your building and press Delete twice (an unfinished one pays back what was not
+  built). War buildings set the stance of the warriors they train.
+- Help (F1) has two pages now: F1 again shows the keys.
+
+**v0.10: Muster War.** Menu "New Muster War vs computer" (1v1 or 2v2), or the lobby mode
 "Muster War" online (sides 1 and 3 against 2 and 4). No economy: pick a unit card and paint banners on
 your Muster Ground (left drag; right-click drops the card). Every 30 seconds the war horn turns all
 banners into a wave that marches down the lane. Gold comes in by itself, from kills, from enemy
@@ -64,4 +77,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.09.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.11.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
