@@ -1,4 +1,4 @@
-# Iron RTS: starts and mission rules (v0.23, test build)
+# Iron RTS: missions & slim web build (v0.25, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,14 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.23: starts.**
+**New in v0.24 & v0.25: missions, slim web build, terrain minimap.**
+- **The Iron Hold** (v0.24): assault a finished castle in the centre of a Huge map (two stone wall rings, gatehouses, towers, moat with causeways, garrison, sorties, war bands and outposts). Scales across Easy, Normal and Hard; destroy the Stronghold keep to win.
+- **The Northern Citadel** (v0.25): a massive fortified citadel against the north edge with a moat, automated drawbridge, Catapult & Trebuchet Towers, braziers, boiling oil, thick walls, palisade screen and traps (Hard adds a second outer ring).
+- **Hold the Fort** (v0.25): defend the central castle ground (Ready castle or Build first with 8 / 12 / 15 min of peace) against 20 escalating waves of raiders with siege engines, progressive arms and veteran ranks.
+- **Smaller, sharper web build**: `index.pck` reduced from 73.3 MB to 26.5 MB (-64%) using Lossy WebP textures with 3D mipmaps and streamlined web LODs.
+- **Upgraded minimap**: shows biome ground colours, elevation shading, rocky ridges and dark forests.
+
+**v0.23: starts.**
 - Start option beside Weather (play alone and lobby): Settled Lands, Small Farm, Fortified Town or
   Ruined Hold. Every side gets the same base.
 - With a start, the mission rules apply: no repairs while an enemy is within 16 m, computer sides
@@ -44,7 +51,7 @@ the keys.
 - On real maps the build cards have a "Land ›" page: Timber Bridge (drag a line across a river or
   lake, built from the bank out), Drawbridge (only your side can cross, Raise/Lower like a gate),
   and earthworks: Raise, Lower, Flatten, Fill and Moat. Citizens dig them.
-- Esc → Cheats...: Infinite resources, Reveal map and War chest (+500 of everything). Other players
+- Esc → Cheats...: Infinite resources and War chest (+500 of everything; Reveal map was retired when fog of war was removed in v0.22). Other players
   are told when a cheat is used.
 
 **v0.17: real maps.**
@@ -59,7 +66,7 @@ the keys.
 **v0.16: sound.**
 - Battle sounds (blows, arrows, catapults and trebuchets, deaths), work sounds, unit voices when you
   select or order, alerts (trained, built, researched, destroyed, war host), birds and wind that
-  quiet down while a battle is heard. Only what your side can see is heard.
+  quiet down while a battle is heard. (Fog-gated hearing was retired in v0.22 when fog of war was removed.)
 - Settings → Game: Sound effects and voices, Ambience. The browser plays sound after your first click.
 
 **v0.15: statistics, replays and info.**
@@ -178,4 +185,4 @@ the others type it next to "Join". Up to four players, PC and browser together. 
 F2 saves, F3 loads, F4 replays from the start, F10 goes back to the menu. The first visit may reload
 the page once (it needs that to run with threads).
 
-Windows version: `iron-rts-windows-v0.14.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
+Windows version: `iron-rts-windows-v0.25.zip` (unzip and keep `iron-rts.exe` next to both `.dll` files).
