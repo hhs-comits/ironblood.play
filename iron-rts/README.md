@@ -1,4 +1,4 @@
-# Iron RTS: a new look for the menus (v0.20, test build)
+# Iron RTS: playing together online (v0.21, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,15 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.20: a new look.**
+**New in v0.21: playing together online.**
+- Pause for everyone (Pause key or Esc menu; the one who paused or the host ends it, at most 5
+  minutes) and game speed for everyone (speed keys). A computer that cannot keep up slows the match a
+  little instead of stuttering.
+- A player who leaves: the computer plays their side on (lobby option).
+- Rematch from the end screen (host). Invite link with a Copy button and a QR code in the lobby: it
+  opens this page with the join code filled in.
+
+**v0.20: a new look.**
 - Every screen shares one look: framed buttons that light up and click, clear check boxes, bronze
   panels. The main menu shows a real match behind it and a big "Play vs computer" button.
 - The match screen is quieter: frame times and unit counts are off (Settings → Game → Performance
