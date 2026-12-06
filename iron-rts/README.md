@@ -1,4 +1,4 @@
-# Iron RTS: IB1 looks, no fog (v0.22, test build)
+# Iron RTS: starts and mission rules (v0.23, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,13 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.22: Halit's fix list.**
+**New in v0.23: starts.**
+- Start option beside Weather (play alone and lobby): Settled Lands, Small Farm, Fortified Town or
+  Ruined Hold. Every side gets the same base.
+- With a start, the mission rules apply: no repairs while an enemy is within 16 m, computer sides
+  repair five times slower (Ruined Hold: repairs twice as fast), clear skies.
+
+**v0.22: Halit's fix list.**
 - No fog of war or shroud: the whole map is always visible (enemy hidden traps stay hidden).
 - Units use the original game's textured models and its work, fight, idle and death animations.
 - Dead animals lie where they fell; Catapult Towers carry a catapult, Trebuchet Towers and the
