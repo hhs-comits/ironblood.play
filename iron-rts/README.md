@@ -1,4 +1,4 @@
-# Iron RTS: missions & slim web build (v0.26, test build)
+# Iron RTS (v0.33, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,15 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.24 & v0.26: missions, slim web build, terrain minimap.**
+**New in v0.33: the map editor.**
+- **Map editor** (main menu): shape the land, place woods, mines, animals, starts, camps, ruins and villages; play your map alone or with friends, or make it a scenario with a story and a goal.
+- **v0.32:** chiefs with a Rally, smarter computer players, flowing rivers you can dam, scaffolding.
+- **v0.31 and v0.30:** clan villages, bandit and beast camps, ruins, raids.
+- **v0.29:** the full economy, the Advanced and Builders versions, borders.
+- **v0.28:** saves in matches with friends, coming back to a match, watching.
+- **v0.27:** the four peoples, match options, the complete Muster War.
+
+**v0.24 & v0.26: missions, slim web build, terrain minimap.**
 - **The Iron Hold** (v0.24): assault a finished castle in the centre of a Huge map (two stone wall rings, gatehouses, towers, moat with causeways, garrison, sorties, war bands and outposts). Scales across Easy, Normal and Hard; destroy the Stronghold keep to win.
 - **The Northern Citadel** (v0.26): a massive fortified citadel against the north edge with a moat, automated drawbridge, Catapult & Trebuchet Towers, braziers, boiling oil, thick walls, palisade screen and traps (Hard adds a second outer ring).
 - **Hold the Fort** (v0.26): defend the central castle ground (Ready castle or Build first with 8 / 12 / 15 min of peace) against 20 escalating waves of raiders with siege engines, progressive arms and veteran ranks.
