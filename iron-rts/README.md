@@ -1,4 +1,4 @@
-# Iron RTS (v0.37, test build)
+# Iron RTS (v0.38, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,12 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.37: controls and battle rules from IRONBLOOD.**
+**New in v0.38: how battles feel.**
+- **Hits you can feel:** units flash and pause for a moment on heavy blows, hit marks burst where weapons land, and clash sounds come on the blow, not the swing.
+- **Falling buildings:** a destroyed building sinks and leans in a cloud of dust, and the screen shakes by its size.
+- **Options:** "Screen shake" (off, low, normal) and "Hit effects" in the Game tab of the menu.
+
+**v0.37: controls and battle rules from IRONBLOOD.**
 - **Selecting and orders:** click and box selection, formations, attack-move, patrol, right-drag, rows of buildings and base templates.
 - **Battle:** locked gates, Fire at ground, citizens' jobs, rally way points, castles.
 - **View and options:** attack and ping pins, the town overview, Muster War formations, quick build, people limit and other start options.
