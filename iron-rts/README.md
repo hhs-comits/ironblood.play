@@ -1,4 +1,4 @@
-# Iron RTS (v0.38, test build)
+# Iron RTS (v0.39, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +6,13 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.38: how battles feel.**
+**New in v0.39: easier to read.**
+- **Units behind buildings** show as a red outline (Game settings: "Units behind buildings").
+- **Strong and weak against:** green and red icons on every train button, named in its tooltip and in the info window.
+- **Clearer shapes:** the Archer carries a long bow, the Poison Archer a short bow and a tall hood, the Spearman a longer spear, the Swordsman a bigger sword and shield.
+- **Distance haze** past the point you look at, and units stand out more from the ground.
+
+**v0.38: how battles feel.**
 - **Hits you can feel:** units flash and pause for a moment on heavy blows, hit marks burst where weapons land, and clash sounds come on the blow, not the swing.
 - **Falling buildings:** a destroyed building sinks and leans in a cloud of dust, and the screen shakes by its size.
 - **Options:** "Screen shake" (off, low, normal) and "Hit effects" in the Game tab of the menu.
