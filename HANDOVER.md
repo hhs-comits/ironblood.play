@@ -1,6 +1,6 @@
 # ironblood.play: handover
 
-Last updated 2026-12-08 (Iron RTS v0.38 web build).
+Last updated 2026-12-08 (Iron RTS v0.39 web build).
 
 ## What this repository is
 Public GitHub Pages site with **built web files only** (no source). Source lives in the private
@@ -25,5 +25,5 @@ repositories `hhs-comits/RTS-Ironblood` (IRONBLOOD 1) and `hhs-comits/Iron-RTS` 
    `BASE_URL=https://hhs-comits.github.io/ironblood.play/iron-rts VARIANTS=.,nothreads node tests/web/web_test.js`.
 
 ## State
-- Iron RTS: v0.38 (hand-feel: hit stop, hurt flash, hit marks, building collapse, screen shake), from Iron-RTS PR 41.
+- Iron RTS: v0.39 (readability: outlines behind buildings, strong/weak icons, clearer shapes, haze), from Iron-RTS PR 42.
 - IRONBLOOD 1: see `HANDOVER.md` in `hhs-comits/RTS-Ironblood`.
