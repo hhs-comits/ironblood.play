@@ -1,4 +1,8 @@
-# Iron RTS (v0.39, test build)
+# Iron RTS (v0.40, test build)
+
+[![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
+
+[![A siege in Iron RTS: a walled Great Hall under attack](media/battle.gif)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,7 +10,13 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.39: easier to read.**
+**New in v0.40: every unit its own role.**
+- **Sharper units:** the Archer has the longest reach on foot; the Poison Archer is a fast, close skirmisher whose venom wears down riders; the Horse Archer is the fastest unit and good against citizens; the Heavy Horse Archer is slower but shoots further and lasts longer; the Swordsman holds the line in heavy armour; the Elite Axeman is fast and hits hardest but takes arrows badly.
+- **Risk pays:** long trade routes earn more per metre; Bandit Camps and Bandit Holds give much richer loot.
+- **A bolder Hard computer:** it sends small raiding parties at the weak spots of your town.
+- **Battle sandbox:** F12 reloads unit numbers from a tuning file to try your own balance.
+
+**v0.39: easier to read.**
 - **Units behind buildings** show as a red outline (Game settings: "Units behind buildings").
 - **Strong and weak against:** green and red icons on every train button, named in its tooltip and in the info window.
 - **Clearer shapes:** the Archer carries a long bow, the Poison Archer a short bow and a tall hood, the Spearman a longer spear, the Swordsman a bigger sword and shield.
