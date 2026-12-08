@@ -1,4 +1,4 @@
-# Iron RTS (v0.33, test build)
+# Iron RTS (v0.37, test build)
 
 **Play:** https://hhs-comits.github.io/ironblood.play/iron-rts/
 (if that one does not start: https://hhs-comits.github.io/ironblood.play/iron-rts/nothreads/)
@@ -6,8 +6,12 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.33: the map editor.**
-- **Map editor** (main menu): shape the land, place woods, mines, animals, starts, camps, ruins and villages; play your map alone or with friends, or make it a scenario with a story and a goal.
+**New in v0.37: controls and battle rules from IRONBLOOD.**
+- **Selecting and orders:** click and box selection, formations, attack-move, patrol, right-drag, rows of buildings and base templates.
+- **Battle:** locked gates, Fire at ground, citizens' jobs, rally way points, castles.
+- **View and options:** attack and ping pins, the town overview, Muster War formations, quick build, people limit and other start options.
+
+- **v0.33: map editor** (main menu): shape the land, place woods, mines, animals, starts, camps, ruins and villages; play your map alone or with friends, or make it a scenario with a story and a goal.
 - **v0.32:** chiefs with a Rally, smarter computer players, flowing rivers you can dam, scaffolding.
 - **v0.31 and v0.30:** clan villages, bandit and beast camps, ruins, raids.
 - **v0.29:** the full economy, the Advanced and Builders versions, borders.
