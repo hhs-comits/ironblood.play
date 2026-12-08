@@ -1,6 +1,6 @@
 # ironblood.play: handover
 
-Last updated 2026-12-08 (Iron RTS v0.39 web build).
+Last updated 2026-12-08 (Iron RTS v0.40 web build).
 
 ## What this repository is
 Public GitHub Pages site with **built web files only** (no source). Source lives in the private
@@ -25,5 +25,5 @@ repositories `hhs-comits/RTS-Ironblood` (IRONBLOOD 1) and `hhs-comits/Iron-RTS` 
    `BASE_URL=https://hhs-comits.github.io/ironblood.play/iron-rts VARIANTS=.,nothreads node tests/web/web_test.js`.
 
 ## State
-- Iron RTS: v0.39 (readability: outlines behind buildings, strong/weak icons, clearer shapes, haze), from Iron-RTS PR 42.
+- Iron RTS: v0.40 (balance, risk and return, bolder Hard computer, sandbox tuning), from Iron-RTS PR 43. `iron-rts/media/` holds the README's Play button and a 10 s siege clip (Godot --write-movie of `--match --siege-demo 900`, ffmpeg to GIF and MP4).
 - IRONBLOOD 1: see `HANDOVER.md` in `hhs-comits/RTS-Ironblood`.

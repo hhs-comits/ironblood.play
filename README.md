@@ -2,7 +2,7 @@
 
 **Play:** https://hhs-comits.github.io/ironblood.play/
 
-**Iron RTS test build (v0.02, battle sandbox):** https://hhs-comits.github.io/ironblood.play/iron-rts/ (see `iron-rts/README.md`)
+**Iron RTS (v0.40), the new version:** [![Play Iron RTS in your browser](iron-rts/media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/) (what is new: [`iron-rts/README.md`](iron-rts/README.md))
 
 IRONBLOOD is a barbarian-age real-time strategy game. This repository holds only the
 built browser version (Godot 4.4 web export); the source code is kept elsewhere.
