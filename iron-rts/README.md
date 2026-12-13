@@ -1,4 +1,4 @@
-# Iron RTS (v0.45, test build)
+# Iron RTS (v0.46, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,16 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.45: quicker in, praise and a helping hand.**
+**New in v0.46: the campaign, The Grey Wolf Saga.**
+- **Campaign** on the title screen, beside Tutorial: four linked chapters made with the map editor, each with its story and goal. Win one and the next opens.
+  1. **The Burned Ford:** drive the Raven Folk raiders from your ford.
+  2. **Winter on the Hill:** hold your hill fort for 20 minutes against two war bands of the Golden Horde.
+  3. **Smoke over the Serpent Hall:** bring rams and catapults round the lakes and burn the Serpent Throne's hall within 25 minutes.
+  4. **One Valley:** with the Raven Folk as allies, destroy the Serpent Throne and the Golden Horde.
+- **Veterans:** up to 12 of your warriors who live to the end of a chapter march with you into the next one.
+- Pick Easy, Normal or Hard for the enemies. Your best time and difficulty are kept for each chapter, and any chapter you have won can be played again.
+
+**v0.45: quicker in, praise and a helping hand.**
 - **Quick match:** "Play vs computer" starts at once with your last choices (Enter does too); everything else is behind "Match options...", with a plain line under each option saying what it does.
 - **Play again** on the end screen after a match alone (same choices, new land) and **Change settings**.
 - **Cheers in the match:** a banner and a horn when you beat off a raid, bring down the first enemy building, raise a Stronghold or a wonder, or knock a side out.
