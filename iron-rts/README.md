@@ -1,4 +1,4 @@
-# Iron RTS (v0.42, test build)
+# Iron RTS (v0.43, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,12 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.42: sound and music.**
+**New in v0.43: computer difficulties and personalities.**
+- **Five difficulties:** Gentle, Easy, Normal, Hard and Brutal. Gentle and Brutal only change how fast the computer gathers and trains and how many citizens it keeps; the first attack still comes after 15 minutes (Gentle, Easy), 11 (Normal) or 7 (Hard, Brutal).
+- **Personalities:** the **Rusher** attacks the moment it may and keeps coming in small hosts, going for your camps and fields; the **Turtler** walls in behind towers, screens and traps; the new **Expander** builds new Great Halls at far veins and woods and attacks late with big hosts. Balanced, Raider, Boomer, Siege and Fortress stay.
+- **Pick each computer:** Play alone has a difficulty and a personality for every computer side, and so does the online lobby. Hover a choice to see what it means.
+
+**v0.42: sound and music.**
 - **Music that follows the match:** a calm lyre and flute while you build, a low drum pulse and horns when enemies come near, and war drums with war horns once your people are fighting. It eases back to calm a while after the fighting ends. New "Music" slider in Game settings (0 turns it off).
 - **Units answer in their own way:** citizens sent to work answer as workers, riders come with their horse, siege crews heave, archers and runners sound lighter and heavy warriors deeper. Click the same men five times and they get annoyed.
 - **Hear the fight:** blows clang on armour and thud on wood or stone walls, the wounded cry out, warriors shout a battle cry as they charge in, and a won match ends with a cheer.
