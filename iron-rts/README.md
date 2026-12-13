@@ -1,4 +1,4 @@
-# Iron RTS (v0.44, test build)
+# Iron RTS (v0.45, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,16 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.44: smoother big battles, colour-safe sides, more key choices.**
+**New in v0.45: quicker in, praise and a helping hand.**
+- **Quick match:** "Play vs computer" starts at once with your last choices (Enter does too); everything else is behind "Match options...", with a plain line under each option saying what it does.
+- **Play again** on the end screen after a match alone (same choices, new land) and **Change settings**.
+- **Cheers in the match:** a banner and a horn when you beat off a raid, bring down the first enemy building, raise a Stronghold or a wonder, or knock a side out.
+- **Goal line** under the top bar: the next building your town wants and what it still costs (Settings -> Game -> Help turns it and the cheers off).
+- **End screen praise:** a title from how you played (Shieldwall, Raider, Builder, ...), up to three deeds, and your numbers count up.
+- **Your saga** on the main menu: wins and losses by difficulty, land and mode, mission medals, deeds, and names for your chief that your wins earn (looks only).
+- **Head start:** a match option giving you (or a friend online) extra goods and citizens. After two losses in a row the end screen offers an easier computer or a head start; a lost mission offers Try again, also one tier easier.
+
+**v0.44: smoother big battles, colour-safe sides, more key choices.**
 - **Big battles run smoother:** with many units on screen, the red outline of units behind buildings stays only on the closest ones and units further off cast no shadow. Settings -> Game -> Large battles (Full detail, Lighter when crowded, Always lighter).
 - **Colour-safe sides:** Settings -> Game -> Side colours -> Colour-safe gives orange, blue, yellow and pink sides that stay apart with red-green or blue-yellow colour blindness and even in grey. Health bars then get quarter marks and stripes when low.
 - **Selection rings show whose unit it is:** solid for yours, dashes for an ally, dots for a foe.
