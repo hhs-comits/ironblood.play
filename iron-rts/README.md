@@ -1,4 +1,4 @@
-# Iron RTS (v0.43, test build)
+# Iron RTS (v0.44, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,14 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.43: computer difficulties and personalities.**
+**New in v0.44: smoother big battles, colour-safe sides, more key choices.**
+- **Big battles run smoother:** with many units on screen, the red outline of units behind buildings stays only on the closest ones and units further off cast no shadow. Settings -> Game -> Large battles (Full detail, Lighter when crowded, Always lighter).
+- **Colour-safe sides:** Settings -> Game -> Side colours -> Colour-safe gives orange, blue, yellow and pink sides that stay apart with red-green or blue-yellow colour blindness and even in grey. Health bars then get quarter marks and stripes when low.
+- **Selection rings show whose unit it is:** solid for yours, dashes for an ally, dots for a foe.
+- **Two keys for every action:** Settings -> Controls has a second column; control groups 1-9 can be moved to other keys too.
+- **Text size:** Settings -> Game -> Text size makes every screen larger (up to 150%).
+
+**v0.43: computer difficulties and personalities.**
 - **Five difficulties:** Gentle, Easy, Normal, Hard and Brutal. Gentle and Brutal only change how fast the computer gathers and trains and how many citizens it keeps; the first attack still comes after 15 minutes (Gentle, Easy), 11 (Normal) or 7 (Hard, Brutal).
 - **Personalities:** the **Rusher** attacks the moment it may and keeps coming in small hosts, going for your camps and fields; the **Turtler** walls in behind towers, screens and traps; the new **Expander** builds new Great Halls at far veins and woods and attacks late with big hosts. Balanced, Raider, Boomer, Siege and Fortress stay.
 - **Pick each computer:** Play alone has a difficulty and a personality for every computer side, and so does the online lobby. Hover a choice to see what it means.
