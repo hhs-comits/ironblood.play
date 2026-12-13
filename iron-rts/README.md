@@ -1,4 +1,4 @@
-# Iron RTS (v0.41, test build)
+# Iron RTS (v0.42, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,13 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.41: the Tutorial.**
+**New in v0.42: sound and music.**
+- **Music that follows the match:** a calm lyre and flute while you build, a low drum pulse and horns when enemies come near, and war drums with war horns once your people are fighting. It eases back to calm a while after the fighting ends. New "Music" slider in Game settings (0 turns it off).
+- **Units answer in their own way:** citizens sent to work answer as workers, riders come with their horse, siege crews heave, archers and runners sound lighter and heavy warriors deeper. Click the same men five times and they get annoyed.
+- **Hear the fight:** blows clang on armour and thud on wood or stone walls, the wounded cry out, warriors shout a battle cry as they charge in, and a won match ends with a cheer.
+- **Town alarm bell:** when one of your buildings is attacked out of view, a bell rings and the spot is marked on the minimap (people in the field keep the horn).
+
+**v0.41: the Tutorial.**
 - **Tutorial** on the title screen: a short guided first match. A panel walks you through 12 steps that tick themselves off as you play: moving the view, picking one unit and a box of them, wood and food, building a Hut, training a Citizen, picking your army, a control group, choosing a formation, marching, and driving out a bandit camp. Then the match goes on against an easy computer.
 
 **v0.40: every unit its own role.**
