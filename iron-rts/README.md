@@ -1,4 +1,4 @@
-# Iron RTS (v0.40, test build)
+# Iron RTS (v0.41, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,10 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.40: every unit its own role.**
+**New in v0.41: the Tutorial.**
+- **Tutorial** on the title screen: a short guided first match. A panel walks you through 12 steps that tick themselves off as you play: moving the view, picking one unit and a box of them, wood and food, building a Hut, training a Citizen, picking your army, a control group, choosing a formation, marching, and driving out a bandit camp. Then the match goes on against an easy computer.
+
+**v0.40: every unit its own role.**
 - **Sharper units:** the Archer has the longest reach on foot; the Poison Archer is a fast, close skirmisher whose venom wears down riders; the Horse Archer is the fastest unit and good against citizens; the Heavy Horse Archer is slower but shoots further and lasts longer; the Swordsman holds the line in heavy armour; the Elite Axeman is fast and hits hardest but takes arrows badly.
 - **Risk pays:** long trade routes earn more per metre; Bandit Camps and Bandit Holds give much richer loot.
 - **A bolder Hard computer:** it sends small raiding parties at the weak spots of your town.
