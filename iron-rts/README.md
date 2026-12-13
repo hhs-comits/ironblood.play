@@ -1,4 +1,4 @@
-# Iron RTS (v0.46, test build)
+# Iron RTS (v0.47, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,14 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.46: the campaign, The Grey Wolf Saga.**
+**New in v0.47: the peoples evened out with computer-vs-computer playtests.**
+- 600 matches between hard computer players showed the Golden Horde winning 62% and the Raven Folk 39%. Now every people wins 47-52%:
+  - **Yurt Camp** now takes only food. It used to take every resource.
+  - **Heavy Horse Archer:** health 75, attack 5, armour 0/1, range 13. Still a little tougher and longer-reaching than the Horse Archer.
+  - **Javelin Raider:** health 60, attack 6, +1 against foot soldiers.
+  - **Poison Archer:** range 17, attack 4, health 45.
+
+**v0.46: the campaign, The Grey Wolf Saga.**
 - **Campaign** on the title screen, beside Tutorial: four linked chapters made with the map editor, each with its story and goal. Win one and the next opens.
   1. **The Burned Ford:** drive the Raven Folk raiders from your ford.
   2. **Winter on the Hill:** hold your hill fort for 20 minutes against two war bands of the Golden Horde.
