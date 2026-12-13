@@ -1,4 +1,4 @@
-# Iron RTS (v0.47, test build)
+# Iron RTS (v0.48, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,16 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.47: the peoples evened out with computer-vs-computer playtests.**
+**New in v0.48: replays and watching.**
+- **Jump anywhere in a replay:** click or drag the time line, or use -30 s / +30 s (keys ` and '). Jumping back is quick.
+- **Biggest battle:** every match notes where the most units fell; a red mark on the time line and the "Biggest battle" button take you to just before it, camera on the spot.
+- **Every side at a glance:** while watching a replay or a friend's online match, a panel shows each side's goods, people, citizens, army, buildings, kills and losses (key /). Click a side to look at its town.
+- **Share replays:** Replays in the menu has Download (Export on the PC) and Import, so you can send a match to a friend. Keep a replay for good with Keep; kept ones are never pushed out by newer matches.
+- **A warning** when a replay was made with an older version and no longer plays the same.
+- **Up to 4 friends can watch** an online match (was 2).
+- **Statistics as a table:** the end screen has "Statistics CSV" for a spreadsheet.
+
+**v0.47: the peoples evened out with computer-vs-computer playtests.**
 - 600 matches between hard computer players showed the Golden Horde winning 62% and the Raven Folk 39%. Now every people wins 47-52%:
   - **Yurt Camp** now takes only food. It used to take every resource.
   - **Heavy Horse Archer:** health 75, attack 5, armour 0/1, range 13. Still a little tougher and longer-reaching than the Horse Archer.
