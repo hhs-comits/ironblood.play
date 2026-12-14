@@ -1,4 +1,4 @@
-# Iron RTS (v0.48, test build)
+# Iron RTS (v0.50, test build)
 
 [![Play Iron RTS in your browser](media/play.svg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
 
@@ -10,7 +10,19 @@
 A test of Iron RTS. Chrome, Edge or Firefox on a PC with a graphics card. Press **F1** in the game for
 the keys.
 
-**New in v0.48: replays and watching.**
+**New in v0.49 and v0.50: a much stronger computer opponent, ring walls, natural mines.**
+
+[![A Hard Turtler computer's settlement inside its ring wall](media/ring-wall.jpg)](https://hhs-comits.github.io/ironblood.play/iron-rts/)
+
+- **Ring walls:** computer players now close their whole settlement inside one ring wall of one material, with a gate on every side and towers beside the gates. No more single wall lines, and never wood right behind stone. After 20 minutes they turn the palisade into stone a side at a time; v0.50 keeps the ring closed while they do.
+- **Smarter armies:** they gather outside a gate and attack only when strong enough, retreat and regroup when a fight goes badly, focus their archers on the weakest enemy, break through walls in the way with siege, and send cavalry to raid your citizens while the main army attacks.
+- **Smarter at home:** they bring the army back when the town is in danger, citizens run from raiders, and they avoid gathering where enemies roam. A bug that stopped them training soldiers while they saved stone is fixed.
+- **Personalities evened out:** in 560 computer-vs-computer matches every personality now wins 36-63% (before: Raider 1%, Expander 86%). The new computer beats the v0.48 one in 92% of Hard matches.
+- **Natural mines:** the flat ground patches under stone and gold mines are gone.
+- **Axe-Thrower (Grey Wolf Clan):** health 50, attack 6, to keep the peoples even.
+- The waiting times stay: no computer attack before 15 / 11 / 7 minutes (Easy / Normal / Hard).
+
+**v0.48: replays and watching.**
 - **Jump anywhere in a replay:** click or drag the time line, or use -30 s / +30 s (keys ` and '). Jumping back is quick.
 - **Biggest battle:** every match notes where the most units fell; a red mark on the time line and the "Biggest battle" button take you to just before it, camera on the spot.
 - **Every side at a glance:** while watching a replay or a friend's online match, a panel shows each side's goods, people, citizens, army, buildings, kills and losses (key /). Click a side to look at its town.
